@@ -1,0 +1,46 @@
+
+DOKUMENTACJA TESTÓW
+Aplikacja: Rejestracja uczestników i karty dostępu
+
+TEST 1
+Opis: Generowanie poprawnej karty.
+Dane wejściowe:
+Imię i nazwisko: Jan Nowak
+Rola: Uczeń
+Liczba dni: 3
+Oczekiwany rezultat:
+Karta zostaje dodana do listy.
+Kod ma format JANO-XXXX.
+Status: ZALICZONY
+
+TEST 2
+Opis: Próba wygenerowania karty bez imienia i nazwiska.
+Dane wejściowe:
+Imię i nazwisko: puste
+Oczekiwany rezultat:
+Wyświetlenie komunikatu:
+Podaj imię i nazwisko uczestnika.
+Karta nie zostaje dodana.
+Status: ZALICZONY
+
+TEST 3
+Opis: Wprowadzenie niepoprawnej liczby dni.
+Dane wejściowe:
+Imię i nazwisko: Adam Kowalski
+Liczba dni: 0
+Oczekiwany rezultat:
+Wyświetlenie komunikatu o błędnej liczbie dni.
+Karta nie zostaje dodana.
+Status: ZALICZONY
+
+TEST 4
+Opis: Usuwanie karty i eksport danych.
+Dane wejściowe:
+Wygenerowanie dwóch kart.
+Zaznaczenie jednej karty.
+Kliknięcie Usuń zaznaczoną.
+Kliknięcie Zapisz listę do TXT.
+Oczekiwany rezultat:
+Usunięcie zaznaczonej karty.
+Zapisanie jednej pozostałej karty do pliku.
+Status: ZALICZONY

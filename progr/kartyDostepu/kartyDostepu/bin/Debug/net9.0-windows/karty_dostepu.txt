@@ -1,0 +1,7 @@
+LISTA KART DOSTĘPU
+==========================
+
+[MIFR-4360] Mikołaj Fras — Nauczyciel (2 dni)
+Uprawnienia administracyjne: Tak
+Dostęp do sieci LAN: Nie
+
